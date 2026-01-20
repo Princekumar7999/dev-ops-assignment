@@ -44,5 +44,6 @@ docker run -p 8080:8080 devops-demo
 | **SCA** | OWASP Dependency Check | Detect known vulnerabilities in dependencies. |
 | **Container Security** | Trivy | Scan the final Docker image for OS/Library vulnerabilities. |
 | **Build & Push** | Docker | Package and publish the secure artifact. |
+| **DAST (CD)** | OWASP ZAP | (Simulated) Scan running application for runtime vulnerabilities. |
 
 See [STEP_BY_STEP_GUIDE.md](STEP_BY_STEP_GUIDE.md) for a detailed implementation walkthrough.

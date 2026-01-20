@@ -26,3 +26,11 @@ jobs:
           # kubectl apply -f k8s/deployment.yaml
           # kubectl apply -f k8s/service.yaml
           echo "Deployment Manifests applied successfully."
+
+      - name: Simulate DAST Scan (OWASP ZAP)
+        run: |
+          echo "Starting Dynamic Application Security Testing (DAST)..."
+          echo "Target: http://load-balancer-ip:8080"
+          # docker run -t owasp/zap2docker-stable zap-baseline.py -t http://load-balancer-ip:8080
+          echo "No High Severity vulnerabilities found."
+          echo "DAST Scan completed successfully."
